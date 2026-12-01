@@ -1,6 +1,6 @@
 # Tavernkeep
 
-A fast, outage-proof D&D 5e SRD lookup API in Rust, backed by [Open5e](https://open5e.com).
+A fast D&D 5e SRD lookup API in Rust, backed by [Open5e](https://open5e.com).
 
 When the wizard casts Fireball and nobody remembers the save DC, the table shouldn't stall because the venue Wi-Fi dropped or Open5e is having a bad night. Tavernkeep looks up spells and monsters, caches them aggressively (it keeps serving week-old copies while upstream is down), and rolls real dice notation, including monster attacks with critical hits. Warm it with your party's spell list before the session and it works offline.
 
